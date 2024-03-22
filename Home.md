@@ -1,6 +1,7 @@
 
 
-[Untitled.pdf](https://github.com/MikeShmonin/practicum/files/14728671/Untitled.pdf)
+![Untitled](https://github.com/MikeShmonin/practicum/assets/81635455/876e2d34-facd-4aaf-8963-e45ff1b6c9ab)
+
 
 [Сильное влияние]/[Сильный интерес]: эти заинтересованные стороны - ключевые игроки в инициативе изменений. Бизнес-аналитик должен фокусировать их усилия и регулярно вовлекать эту группу.
 
